@@ -184,3 +184,48 @@ section h2 {
         font-size: 2rem;
     }
 }
+/* --- BONUS: Dark Mode Styles --- */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode nav {
+    background-color: #000;
+}
+
+body.dark-mode section h2,
+body.dark-mode .hero h1 {
+    color: #fff;
+}
+
+body.dark-mode .hero,
+body.dark-mode .project-card {
+    background-color: #1e1e1e;
+    border-bottom-color: #333;
+}
+
+body.dark-mode .project-card {
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .skill-tag {
+    background-color: #333;
+    color: #fff;
+}
+
+body.dark-mode input, 
+body.dark-mode textarea {
+    background-color: #333;
+    color: #fff;
+    border-color: #555;
+}
+
+/* Fix button spacing in hero */
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
